@@ -10,7 +10,7 @@ function App() {
 
   const fetchData = async (input) => {
     console.log({ input });
-    const endpointUrl = `http://www.omdbapi.com/?t=${input}&apikey=${apiKey}`;
+    const endpointUrl = `https://www.omdbapi.com/?t=${input}&apikey=${apiKey}`;
     const apiData = await fetch(endpointUrl).then((response) =>
       response.json()
     );
